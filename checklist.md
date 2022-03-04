@@ -6,23 +6,31 @@
 	* is it copied to a path that can be found?
 
 
-* you've downloaded latest from red-lang
+* you've downloaded latest from https://www.red-lang.org/p/download.html
 	* or
-* you've cloned or downloaded source from github.com/red/red 
-	*  and Rebol and built the gui console
+* you've cloned or downloaded source from https://github.com/red/red 
+	*  and Rebol and built the gui console following the instructions there.
 
+
+the first time you run precompiled red, it will take some seconds 
+to compile its own shared lib and configure. 
+
+on windows,
+ the default is the gui-console unless you include `--cli` option.
 
 
  * which Operating System?
 	* windows, has your Anti-Virus quarantined the program?
+		*	exclude the config directory and your work dir
 	
-	* linux, including using wine or some virtual machine
-		*	installed 32bit libs?
-		 	see: red-lang.org download page
-		
-	* Mac, newer versions require 64 bit so need a virtual solution
-		* red is 32 bit at this time
-		 	see: unofficial prepared docker/vm 
+	* linux, including using newer wine or some virtual machine
+		* installed 32bit libs? is gtk available?
+		 	see: https://www.red-lang.org/p/download.html
+		 	
+	* Mac, newer versions as of 2020 require all programs of 64 bit
+		* red is 32 bit at this time so needs a virtual solution
+
+	see: unofficial prepared docker/vm, some may work for any OS too
 		```
 		https://github.com/red/red/wiki/[LINKS]-Unofficial-Red-images
 		https://gist.github.com/refaktor/d05d550d20fb882c74c70104fd929bfb
@@ -70,7 +78,7 @@ for more assistance and to join the community:
 
 
 
-
+diagram needs newer browser?
 ```mermaid
 graph TD
    A(red <br>not working) --> B{windows Anti Virus?}
@@ -80,14 +88,5 @@ graph TD
    D -->|No| F(S)
 ```
 
-```lang=diagram
-stateDiagram-v2
-  [*] --> Still
-  Still --> [*]
 
-  Still --> Moving
-  Moving --> Still
-  Moving --> Crash
-  Crash --> [*]
-```
 <img SEO="red wont run, red won't run, problem running red, error red.exe, why red disappear, red checklist">
